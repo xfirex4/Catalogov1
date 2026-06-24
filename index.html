@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variedades Masha - Catálogo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ANIMACIÓN DE BIENVENIDA CON NOMBRE -->
+    <div id="welcome-screen">
+        <div class="welcome-content">
+            <h1>Variedades Masha</h1>
+            <p>Eternizando momentos especiales</p>
+            <input type="text" id="user-name" placeholder="¿Cuál es tu nombre?" autocomplete="off">
+            <button id="enter-btn">Entrar al Catálogo</button>
+            <p id="error-msg" style="color: red; display: none; margin-top: 10px; font-size: 0.9rem;">Por favor, ingresa tu nombre para continuar.</p>
+        </div>
+    </div>
+
+    <!-- MENÚ DE NAVEGACIÓN MODERNO (Glassmorphism) -->
+    <nav id="navbar">
+        <div class="nav-links">
+            <a href="#flores">Flores</a>
+            <a href="#ramos">Ramos</a>
+            <a href="#llaveros">Llaveros</a>
+            <a href="#prensapelos">Prensapelos</a>
+            <a href="#cajas">Cajas</a>
+            <a href="#personalizados">Personalizados</a>
+        </div>
+        <button id="theme-toggle" title="Cambiar modo">🌙</button>
+    </nav>
+
+    <!-- CONTENEDOR PRINCIPAL -->
+    <main id="catalog-content">
+
+        <!-- BARRA DE BÚSQUEDA (NUEVO) -->
+        <div class="search-container">
+            <input type="text" id="search-bar" placeholder="🔍 Buscar flores, ramos, cajas...">
+        </div>
+        
+        <!-- SECCIÓN: FLORES -->
+        <section id="flores">
+            <h2>Nuestras Flores</h2>
+            <div class="grid-container">
+                
+                <!-- ========================================== -->
+                <!-- TARJETA DE PRODUCTO (Plantilla ultra limpia) -->
+                <div class="card">
+                    <img src="ruta/a/tu/foto1.jpg" alt="Flor" loading="lazy">
+                    <h3>Girasol Eterno</h3>
+                    <p>Hermoso girasol que nunca se marchita.</p>
+                    <!-- Solo pon el nombre del producto en data-producto -->
+                    <button class="btn-whatsapp" data-producto="Girasol Eterno">Pedir por WhatsApp</button>
+                </div>
+                <!-- ========================================== -->
+
+                <div class="card">
+                    <img src="ruta/a/tu/foto2.jpg" alt="Flor" loading="lazy">
+                    <h3>Rosa Eterna Individual</h3>
+                    <p>Rosa del color de tu preferencia.</p>
+                    <button class="btn-whatsapp" data-producto="Rosa Eterna Individual">Pedir por WhatsApp</button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECCIÓN: RAMOS -->
+        <section id="ramos">
+            <h2>Ramos Hermosos</h2>
+            <div class="grid-container">
+                <div class="card">
+                    <img src="ruta/a/tu/foto3.jpg" alt="Ramo" loading="lazy">
+                    <h3>Ramo de 12 Rosas</h3>
+                    <p>Envoltura coreana elegante.</p>
+                    <button class="btn-whatsapp" data-producto="Ramo de 12 Rosas">Pedir por WhatsApp</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Agrega las demás secciones (llaveros, cajas, etc.) siguiendo la misma estructura -->
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
